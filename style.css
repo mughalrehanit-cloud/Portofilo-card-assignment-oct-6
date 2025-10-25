@@ -1,0 +1,93 @@
+
+body{
+  font-family:century Gothic;
+    background: linear-gradient(to right, skyblue,blue);
+    
+}
+
+
+.rectengle{
+    width: 20%;
+    height: 30em;
+    border: 0.3em solid lightseagreen;
+    text-align: center;
+    padding-left: 2em;
+    padding-right: 2em;
+    border-radius: 1.5em;
+    background-color: lightcoral ;
+}
+.image_box{
+    height: 8em;
+    /* border: 2px solid black; */
+}
+img{
+    margin-top:1em;
+    border-radius: 5em;
+    margin-bottom: 1em;
+    border: 0.3em solid lightblue;
+    width: 6em;
+    animation-name: image_pic;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+    animation-direction:alternate;
+}
+@keyframes image_pic{
+    from{margin-bottom: 0.3em;}
+    to{margin-top: 0;}
+}
+.data{
+    text-align: center;
+    /* border: 1px solid black; */
+}
+.data p{
+    margin-bottom: 1em;
+}
+.data_animate{
+    height: 5em;
+    /* border: 2px solid black ; */
+}
+.button_box{
+    height: 3em;
+    /* border: 2px solid black; */
+}
+.button_box button{
+    margin-top: 2em;
+    border-radius: 2em;
+    /* padding:0.5em,0.5em,0.5em,1em; */
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    padding-left: 1em;
+    padding-right: 1em;
+    background-color: white;
+    border: 0.2em solid white;
+    animation-name: but_bo;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction:alternate;
+}
+
+
+@keyframes but_bo{
+    from{background-color: orange;border: 0.1em solid orange; color:white;box-shadow: 0px 0px 0px 10px lightblue}
+    to{
+        background-color:red ;color:white;
+    }
+}
+#txt{
+    color: red;
+    animation: rotate;
+    animation-duration: 4s;
+    animation-iteration-count:infinite;
+    animation-timing-function: linear;
+    /* animation-direction:alternate; */
+}
+
+@keyframes rotate{
+        from{
+            transform: rotate(-360deg);
+        }
+        to{
+            tranform:rotate(0deg);
+        }
+
+}
